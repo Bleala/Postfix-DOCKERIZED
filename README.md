@@ -449,18 +449,23 @@ docker pull bleala/postfix:latest
 
 ## Versions
 
+**1.1.3 - 01.12.2026:**
+
+* Update Postfix to 3.11.8
+* Update Alpine to 3.24.4
+
+**Current Versions:**<br>
+
+* Postfix 3.11.8
+* Alpine 3.24.4
+
+<details>
+<summary>Old Version History</summary><br>
+
 **1.1.2 - 07.07.2026:**
 
 * Update Postfix to 3.11.4
 * Update Alpine to 3.24.1
-
-**Current Versions:**<br>
-
-* Postfix 3.11.4
-* Alpine 3.24.1
-
-<details>
-<summary>Old Version History</summary><br>
 
 **1.1.1 - 11.05.2026:**
 
