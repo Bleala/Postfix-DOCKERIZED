@@ -1,7 +1,7 @@
 # Global variables
-ARG ALPINE_VERSION="3.24.1" \
+ARG ALPINE_VERSION="3.24.4" \
     IMAGE_VERSION="1.1.2" \
-    POSTFIX_VERSION="3.11.4"
+    POSTFIX_VERSION="3.11.8"
 
 # -----------------------------------------------------------------------------------------------
 
